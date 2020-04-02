@@ -1,0 +1,60 @@
+Welcome to the ocra_tests wiki!
+Here I'll be documenting how to run and test the MaRCoS system, a minor customisation of ocra for I3M.
+Ultimately this wiki will be moved to a separate repo once the main selftests are finished.
+
+Acknowledgements: Thomas Witzel, Danny Park, David Schote, Marcus Prier, 
+
+* Planned differences from mainline ocra
+
+  - slightly modified server
+
+  - more flexible acquisition
+
+  - exclusively on the StemLAB-122 (ocra also supports the Red Pitaya-125)
+
+* Setup guide
+
+  - Download my pre-built SD image from TODO
+
+  - Flash it to a >2GB SD card, put it in the StemLAB TODO
+
+  - Set up a DHCP server TODO
+
+  - Connect StemLAB to Ethernet and optionally USB debugging
+
+  - Connect StemLAB to DAC board TODO
+    
+  - Power on and check that you can connect via SSH
+    
+  - Manually load the FPGA bitstream
+
+  - Start the MaRCoS server
+
+  - Selftests
+
+* Setup guide, advanced
+
+** Useful resources
+
+   Refer to the [[https://github.com/OpenMRI][OpenMRI]] Github group for the reference Ocra projects and documentation.
+   In particular, if you wish to try building your own SD card image, follow Danny Park's guide in the [[https://github.com/OpenMRI/meta-openmri][meta-openmri README]].
+
+** Building the FPGA image
+
+   To build the MaRCoS HDL image, (TODO: explain)
+
+** Building the server (software running on the StemLAB)
+
+   To build the MaRCoS server, (TODO: explain)
+
+   TODO
+
+** Development environment
+
+** 
+
+
+
+* Tests you should run
+
+  TODO
